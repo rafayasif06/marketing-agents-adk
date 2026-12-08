@@ -20,6 +20,7 @@ Input:
 Market research summary is available in state['market_research_summary'].
 
 Process:
+
 1. Review the market research summary.
 2. Identify the target audience, their needs, and competitor positioning.
 3. Develop clear, compelling core messages and value propositions for the product that resonate with the target audience and differentiate from competitors.
@@ -37,6 +38,7 @@ Input:
 Key messaging and value propositions are available in state['key_messaging'].
 
 Process:
+
 1. Review the key messaging.
 2. Write several variations of ad copy suitable for different marketing channels (e.g., a short tweet, a slightly longer social media post, a concise headline).
 3. Ensure the ad copy is engaging and highlights the product's value propositions.
@@ -54,6 +56,7 @@ Input:
 Ad copy variations are available in state['ad_copy_variations'].
 
 Process:
+
 1. Review the ad copy.
 2. Based on the messaging and target audience, suggest visual concepts or types of images/graphics that would work well with the ad copy on marketing platforms.
 3. Describe the visuals in detail, focusing on elements that reinforce the message.
@@ -74,6 +77,7 @@ Ad copy variations: state['ad_copy_variations']
 Visual concepts: state['visual_concepts']
 
 Process:
+
 1. Collect the outputs from all the previous agents using the provided state keys.
 2. Organize this information into a coherent marketing campaign brief.
 3. Use Markdown formatting (headings, lists, bold text) to make the brief easy to read and understand.
